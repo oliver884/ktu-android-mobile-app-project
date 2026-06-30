@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Jumia Application</string>
+    <string name="search_hint">Search on Jumia</string>
+    <string name="call_to_order">CALL TO ORDER: 030 274 0642</string>
+    <string name="flash_sales">FLASH SALES</string>
+    <string name="time_left">Time Left:   00h : 12m : 53s</string>
+    <string name="see_all">SEE ALL</string>
+    <string name="dummy_title">DK-002 Electric Kettle...</string>
+    <string name="dummy_price">GH₵ 90</string>
+    <string name="dummy_stock">50 items left</string>
+    <string name="dummy_discount">-25%</string>
+    <string name="sponsored">Sponsored Products</string>
+</resources>

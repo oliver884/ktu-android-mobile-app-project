@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jumia_red">#EE2B2E</color>
+    <color name="jumia_orange">#F68B1E</color>
+    <color name="jumia_yellow">#F8C146</color>
+    <color name="discount_bg">#FFF0E6</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_light">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <color name="stock_track">#E0E0E0</color>
+    <color name="search_bg">#F5F5F5</color>
+    <color name="bg_grey">#F2F2F2</color>
+</resources>
